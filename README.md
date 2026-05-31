@@ -1,71 +1,74 @@
-# Getting Started with Create React App
+# ⚛️ React Interactive To-Do List
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Una aplicación moderna, responsiva e interactiva de gestión de tareas diarias desarrollada en **React (JavaScript)**. Diseñada bajo principios de componentización limpia y persistencia local para asegurar una experiencia de usuario fluida y sin fricciones.
 
-## Available Scripts
+[![React](https://img.shields.io/badge/React-18.x-blue?style=flat-square&logo=react)](https://react.dev/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow?style=flat-square&logo=javascript)](https://developer.mozilla.org/es/docs/Web/JavaScript)
+[![CSS3](https://img.shields.io/badge/CSS3-Custom-orange?style=flat-square&logo=css3)](https://www.w3.org/Style/CSS/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](LICENSE)
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🌟 Características Clave
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+*   **Creación Ágil de Tareas:** Agrega actividades con títulos claros de forma instantánea.
+*   **Edición in-place:** Edita y actualiza tareas ya creadas directamente en la lista sin perder el foco.
+*   **Control de Estado:** Marca tareas como completadas para llevar un control visual exacto de tus metas del día.
+*   **Persistencia con LocalStorage:** Las tareas se guardan automáticamente en la memoria local de tu navegador, evitando la pérdida de información al refrescar la página.
+*   **Diseño 100% Responsivo:** Interfaz completamente fluida adaptada a dispositivos móviles, tablets y ordenadores de escritorio.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🛠️ Tecnologías y Arquitectura
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+*   **Frontend Library:** React (Functional Components & Hooks)
+*   **Gestión de Estado Local:** Hook de React `useState`
+*   **Persistencia:** API nativa del navegador `window.localStorage`
+*   **Estilos:** Hojas de estilos en cascada CSS3 semánticas y adaptativas.
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## 🚀 Instalación y Despliegue Local
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Sigue estos sencillos pasos para clonar y ejecutar el proyecto en tu entorno local:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 1. Requisitos Previos
+Asegúrate de tener instalado [Node.js](https://nodejs.org/) (versión 16.x o superior) y npm en tu máquina.
 
-### `npm run eject`
+### 2. Clonar el Repositorio
+```bash
+git clone https://github.com/bryanruiz1028/react-todo-list.git
+cd react-todo-list
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 3. Instalar Dependencias
+```bash
+npm install
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### 4. Iniciar el Servidor de Desarrollo
+```bash
+npm start
+```
+El servidor se iniciará automáticamente en `http://localhost:3000`.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 📂 Estructura del Código Fuente
 
-## Learn More
+```text
+src/
+├── components/          # Componentes independientes de la aplicación
+│   ├── TodoForm.js     # Formulario de entrada de nuevas tareas
+│   ├── TodoItem.js     # Representación individual y edición de cada tarea
+│   └── TodoList.js     # Contenedor de la lista y lógica central
+├── App.js               # Componente principal y punto de entrada lógico
+├── App.css              # Hoja de estilos del diseño responsivo
+└── index.js             # Renderizado raíz de la aplicación en el DOM
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 📄 Licencia
 
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-# Aplicacion_de_Lista_de_Tareas_Interactiva_con_React
+Este proyecto está bajo la Licencia MIT - mira el archivo [LICENSE](LICENSE) para más detalles.
